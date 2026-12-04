@@ -3,7 +3,7 @@
   "type": "theme",
   "name": "Aurora Glass",
   "description": "Полупрозрачные стеклянные панели над мягким сиянием цветов логотипа OMNEX — фиолетовый, синий, бирюзовый. Чат лежит прямо на фоне.",
-  "version": "1.1.0",
+  "version": "1.2.0",
   "base": "dark",
   "colors": {
     "bg": "#07080c",
@@ -19,6 +19,30 @@
     "on-accent": "#0b0b14",
     "canvas": "#07080c"
   },
+  "variants": {
+    "light": {
+      "colors": {
+        "bg": "#fbfbff",
+        "side": "#ffffff",
+        "surface": "#ffffff",
+        "surface2": "#f0effc",
+        "line": "#e2e1f3",
+        "fg": "#15162b",
+        "muted": "#545873",
+        "faint": "#71758f",
+        "accent": "#6d4cf5",
+        "accent-hi": "#5a37e6",
+        "on-accent": "#ffffff",
+        "canvas": "#eef0fb"
+      },
+      "glow": [
+        "#8b5cf6",
+        "#3b5bff",
+        "#06b6d4"
+      ]
+    }
+  },
+  "preview": "preview.png",
   "style": {
     "radius": 1.35,
     "islands": {
